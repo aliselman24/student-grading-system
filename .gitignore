@@ -1,2 +1,14 @@
-"*.exe" 
-"*.o" 
+# Derleme ve çalıştırılabilir dosyalar
+*.exe
+*.out
+*.o
+*.obj
+grading-system
+
+# IDE ve derleyici klasörleri
+.vscode/
+.vs/
+Debug/
+Release/
+x64/
+*.log

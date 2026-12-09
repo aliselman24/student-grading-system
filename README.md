@@ -1,36 +1,66 @@
-# 📊 Student Grading Simulation & Analysis System
+# 📊 Öğrenci Not Simülasyonu ve Analiz Sistemi
 
-![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Simulation](https://img.shields.io/badge/Type-Console%20Simulation-green?style=for-the-badge)
-![Statistics](https://img.shields.io/badge/Feature-Statistical%20Analysis-orange?style=for-the-badge)
+![C++](https://img.shields.io/badge/Dil-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Konsol Uygulaması](https://img.shields.io/badge/Tür-Konsol%20Simülasyonu-0F766E?style=flat-square)
+![Lisans](https://img.shields.io/badge/Lisans-MIT-17365D?style=flat-square)
 
-## 📝 Proje Hakkında (About)
-Bu proje, C++ programlama dili kullanılarak geliştirilmiş bir **Öğrenci Notlandırma ve İstatistik Analiz Sistemidir**.
+## 📝 Proje Hakkında
 
-Uygulama, kullanıcı tarafından belirlenen sınav ağırlıklarına (Vize, Kısa Sınav, Ödev, Final vb.) göre bir sınıf ortamı simüle eder. Öğrenci isimleri ve notları rastgele (random) oluşturulur, ardından sınıfın genel başarısı, standart sapması ve harf notu dağılımı hesaplanarak raporlanır.
+Bu proje, C++ programlama dili kullanılarak geliştirilmiş bir **Öğrenci Notlandırma ve İstatistiksel Analiz Sistemidir**.
 
-## ✨ Özellikler (Features)
+Uygulama, kullanıcı tarafından belirlenen değerlendirme ağırlıklarına (vize, kısa sınavlar, ödevler, final vb.) göre bir sınıf ortamı simüle eder. Öğrenci isimleri ve sınav notları belirli aralıklarla rastgele üretilir; ardından sınıf ortalaması, standart sapma ve harf notu dağılımı hesaplanarak konsol ekranında raporlanır.
 
-* **Dinamik Ağırlıklandırma:** Kullanıcı, sınavların ve ödevlerin yıl sonu notuna etkisini (yüzdelik dilim) kendi belirler.
-* **Rastgele Veri Üretimi:** Öğrenci isimleri, soyisimleri ve sınav notları belirli algoritmalarla rastgele üretilir; her çalıştırıldığında farklı bir senaryo oluşur.
-* **İstatistiksel Analiz:**
-    * Sınıf Ortalaması
-    * Standart Sapma Hesaplaması (Standard Deviation)
-    * En Yüksek ve En Düşük Not Takibi
-* **Harf Notu Dağılımı:** Öğrencilerin başarı durumuna göre (AA, BA, BB... FF) harf notlarının dağılımı listelenir.
-* **Türkçe Karakter Desteği:** `setlocale` kullanılarak Türkçe karakter uyumluluğu sağlanmıştır.
+## ✨ Özellikler
 
-## 🛠️ Kullanılan Teknolojiler
+- **Dinamik Ağırlıklandırma:** Vize, kısa sınav, ödev ve yıl içi/final değerlendirme oranları kullanıcı tarafından belirlenir.
+- **Rastgele Sınıf Simülasyonu:** Öğrenci ad-soyadları ve notları her çalıştırmada farklı senaryolarla üretilir.
+- **İstatistiksel Analiz:**
+  - Sınıf ortalaması hesaplama
+  - Standart sapma (Standard Deviation) analizi
+  - En yüksek ve en düşük not takibi
+- **Harf Notu Dağılımı:** Öğrencilerin başarı puanlarına göre harf notları atanır ve dağılım raporlanır.
 
-* **Dil:** C++
-* **Kütüphaneler:** `<iostream>`, `<cmath>` (Matematiksel işlemler), `<cstdlib>` (Random), `<string>`
-* **Veri Yapıları:** Structs (Yapılar), Dynamic Arrays (Dinamik Diziler)
+## 🛠️ Teknolojiler
 
-## 🚀 Kurulum ve Çalıştırma (Build & Run)
+- **Dil:** C++
+- **Standart Kütüphaneler:** `<iostream>`, `<iomanip>`, `<limits>`, `<cstdlib>`, `<ctime>`, `<string>`, `<cmath>`
+- **Veri Yapıları:** `struct` (`Ogrenci`) ve dinamik diziler
 
-Projeyi derlemek için herhangi bir C++ derleyicisi (GCC, MinGW, Visual Studio) kullanabilirsiniz.
+## 📁 Proje Yapısı
 
-**GCC (Terminal) ile Derleme:**
+```text
+student-grading-system/
+├── .gitignore
+├── LICENSE
+├── main.cpp
+└── README.md
+```
+
+## 🚀 Kurulum ve Çalıştırma
+
+### 1. Depoyu Klonlayın
+
 ```bash
-g++ main.cpp -o GradingSystem
-./GradingSystem
+git clone https://github.com/aliselman24/student-grading-system.git
+cd student-grading-system
+```
+
+### 2. Derleyin ve Çalıştırın
+
+**Linux / macOS:**
+
+```bash
+g++ main.cpp -o grading-system
+./grading-system
+```
+
+**Windows (MinGW / PowerShell):**
+
+```powershell
+g++ main.cpp -o grading-system.exe
+.\grading-system.exe
+```
+
+## 📄 Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
